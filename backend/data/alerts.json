@@ -1,0 +1,970 @@
+[
+  {
+    "id": "AL-0001",
+    "key": "192.168.1.30|tcp",
+    "title": "Possible scanning activity from 192.168.1.30",
+    "severity": "critical",
+    "status": "new",
+    "timestamp": "2026-10-24T17:25:01.934497+00:00",
+    "sourceIp": "192.168.1.30",
+    "destIp": "192.168.1.193 (+34 more)",
+    "deviceName": "192.168.1.30",
+    "protocol": "tcp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 0.9997,
+    "flowCount": 877,
+    "reason": "The Random Forest model flagged 877 flows from 192.168.1.30 (tcp) as attack-like, spread across 35 destination IPs and 842 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "877",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "35",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "842",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "1.000",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-24T17:25:01.934497+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0002",
+    "key": "192.168.1.32|tcp",
+    "title": "Possible scanning activity from 192.168.1.32",
+    "severity": "critical",
+    "status": "new",
+    "timestamp": "2026-10-24T17:25:01.947172+00:00",
+    "sourceIp": "192.168.1.32",
+    "destIp": "192.168.1.195 (+25 more)",
+    "deviceName": "192.168.1.32",
+    "protocol": "tcp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 0.9994,
+    "flowCount": 451,
+    "reason": "The Random Forest model flagged 451 flows from 192.168.1.32 (tcp) as attack-like, spread across 26 destination IPs and 427 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "451",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "26",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "427",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "0.999",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-24T17:25:01.947172+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0003",
+    "key": "192.168.1.31|tcp",
+    "title": "Possible scanning activity from 192.168.1.31",
+    "severity": "critical",
+    "status": "new",
+    "timestamp": "2026-10-24T17:25:01.956541+00:00",
+    "sourceIp": "192.168.1.31",
+    "destIp": "192.168.1.186 (+10 more)",
+    "deviceName": "192.168.1.31",
+    "protocol": "tcp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 0.9999,
+    "flowCount": 148,
+    "reason": "The Random Forest model flagged 148 flows from 192.168.1.31 (tcp) as attack-like, spread across 11 destination IPs and 142 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "148",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "11",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "142",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "1.000",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-24T17:25:01.956541+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0004",
+    "key": "192.168.1.194|tcp",
+    "title": "Possible scanning activity from 192.168.1.194",
+    "severity": "high",
+    "status": "new",
+    "timestamp": "2026-10-24T17:25:01.976858+00:00",
+    "sourceIp": "192.168.1.194",
+    "destIp": "192.168.1.30 (+2 more)",
+    "deviceName": "192.168.1.194",
+    "protocol": "tcp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 0.9998,
+    "flowCount": 44,
+    "reason": "The Random Forest model flagged 44 flows from 192.168.1.194 (tcp) as attack-like, spread across 3 destination IPs and 44 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "44",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "3",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "44",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "1.000",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-24T17:25:01.976858+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0005",
+    "key": "192.168.1.193|tcp",
+    "title": "Possible scanning activity from 192.168.1.193",
+    "severity": "high",
+    "status": "new",
+    "timestamp": "2026-10-24T17:25:01.987366+00:00",
+    "sourceIp": "192.168.1.193",
+    "destIp": "192.168.1.30 (+2 more)",
+    "deviceName": "192.168.1.193",
+    "protocol": "tcp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 1.0,
+    "flowCount": 29,
+    "reason": "The Random Forest model flagged 29 flows from 192.168.1.193 (tcp) as attack-like, spread across 3 destination IPs and 29 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "29",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "3",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "29",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "1.000",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-24T17:25:01.987366+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0006",
+    "key": "192.168.1.152|tcp",
+    "title": "Possible scanning activity from 192.168.1.152",
+    "severity": "medium",
+    "status": "new",
+    "timestamp": "2026-10-24T17:25:02.006463+00:00",
+    "sourceIp": "192.168.1.152",
+    "destIp": "192.168.1.32 (+2 more)",
+    "deviceName": "192.168.1.152",
+    "protocol": "tcp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 1.0,
+    "flowCount": 15,
+    "reason": "The Random Forest model flagged 15 flows from 192.168.1.152 (tcp) as attack-like, spread across 3 destination IPs and 15 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "15",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "3",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "15",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "1.000",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-24T17:25:02.006463+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0007",
+    "key": "192.168.1.190|tcp",
+    "title": "Possible scanning activity from 192.168.1.190",
+    "severity": "medium",
+    "status": "new",
+    "timestamp": "2026-10-24T17:25:02.021672+00:00",
+    "sourceIp": "192.168.1.190",
+    "destIp": "192.168.1.30 (+1 more)",
+    "deviceName": "192.168.1.190",
+    "protocol": "tcp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 1.0,
+    "flowCount": 10,
+    "reason": "The Random Forest model flagged 10 flows from 192.168.1.190 (tcp) as attack-like, spread across 2 destination IPs and 10 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "10",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "2",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "10",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "1.000",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-24T17:25:02.021672+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0008",
+    "key": "192.168.1.31|udp",
+    "title": "Possible scanning activity from 192.168.1.31",
+    "severity": "low",
+    "status": "new",
+    "timestamp": "2026-10-24T17:25:02.037369+00:00",
+    "sourceIp": "192.168.1.31",
+    "destIp": "192.168.1.1",
+    "deviceName": "192.168.1.31",
+    "protocol": "udp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 0.995,
+    "flowCount": 4,
+    "reason": "The Random Forest model flagged 4 flows from 192.168.1.31 (udp) as attack-like, spread across 1 destination IPs and 1 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "4",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "1",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "1",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "0.995",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-24T17:25:02.037369+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0009",
+    "key": "192.168.1.30|udp",
+    "title": "Possible scanning activity from 192.168.1.30",
+    "severity": "low",
+    "status": "new",
+    "timestamp": "2026-10-24T17:25:02.050510+00:00",
+    "sourceIp": "192.168.1.30",
+    "destIp": "192.168.1.152 (+1 more)",
+    "deviceName": "192.168.1.30",
+    "protocol": "udp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 0.9867,
+    "flowCount": 3,
+    "reason": "The Random Forest model flagged 3 flows from 192.168.1.30 (udp) as attack-like, spread across 2 destination IPs and 3 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "3",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "2",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "3",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "0.987",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-24T17:25:02.050510+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0010",
+    "key": "192.168.1.32|udp",
+    "title": "Possible scanning activity from 192.168.1.32",
+    "severity": "low",
+    "status": "new",
+    "timestamp": "2026-10-24T17:25:02.066709+00:00",
+    "sourceIp": "192.168.1.32",
+    "destIp": "192.168.1.1",
+    "deviceName": "192.168.1.32",
+    "protocol": "udp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 1.0,
+    "flowCount": 3,
+    "reason": "The Random Forest model flagged 3 flows from 192.168.1.32 (udp) as attack-like, spread across 1 destination IPs and 1 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "3",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "1",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "1",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "1.000",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-24T17:25:02.066709+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0011",
+    "key": "192.168.1.32|icmp",
+    "title": "Possible scanning activity from 192.168.1.32",
+    "severity": "low",
+    "status": "new",
+    "timestamp": "2026-10-24T17:25:02.087911+00:00",
+    "sourceIp": "192.168.1.32",
+    "destIp": "192.168.35.101 (+1 more)",
+    "deviceName": "192.168.1.32",
+    "protocol": "icmp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 0.98,
+    "flowCount": 2,
+    "reason": "The Random Forest model flagged 2 flows from 192.168.1.32 (icmp) as attack-like, spread across 2 destination IPs and 1 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "2",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "2",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "1",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "0.980",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-24T17:25:02.087911+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0012",
+    "key": "192.168.1.30|tcp",
+    "title": "Possible scanning activity from 192.168.1.30",
+    "severity": "critical",
+    "status": "new",
+    "timestamp": "2026-10-30T04:34:59.912737+00:00",
+    "sourceIp": "192.168.1.30",
+    "destIp": "192.168.1.193 (+34 more)",
+    "deviceName": "192.168.1.30",
+    "protocol": "tcp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 0.9997,
+    "flowCount": 877,
+    "reason": "The Random Forest model flagged 877 flows from 192.168.1.30 (tcp) as attack-like, spread across 35 destination IPs and 842 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "877",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "35",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "842",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "1.000",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-30T04:34:59.912737+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0013",
+    "key": "192.168.1.32|tcp",
+    "title": "Possible scanning activity from 192.168.1.32",
+    "severity": "critical",
+    "status": "new",
+    "timestamp": "2026-10-30T04:34:59.962238+00:00",
+    "sourceIp": "192.168.1.32",
+    "destIp": "192.168.1.195 (+25 more)",
+    "deviceName": "192.168.1.32",
+    "protocol": "tcp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 0.9994,
+    "flowCount": 451,
+    "reason": "The Random Forest model flagged 451 flows from 192.168.1.32 (tcp) as attack-like, spread across 26 destination IPs and 427 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "451",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "26",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "427",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "0.999",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-30T04:34:59.962238+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0014",
+    "key": "192.168.1.31|tcp",
+    "title": "Possible scanning activity from 192.168.1.31",
+    "severity": "critical",
+    "status": "new",
+    "timestamp": "2026-10-30T04:34:59.991239+00:00",
+    "sourceIp": "192.168.1.31",
+    "destIp": "192.168.1.186 (+10 more)",
+    "deviceName": "192.168.1.31",
+    "protocol": "tcp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 0.9999,
+    "flowCount": 148,
+    "reason": "The Random Forest model flagged 148 flows from 192.168.1.31 (tcp) as attack-like, spread across 11 destination IPs and 142 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "148",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "11",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "142",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "1.000",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-30T04:34:59.991239+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0015",
+    "key": "192.168.1.194|tcp",
+    "title": "Possible scanning activity from 192.168.1.194",
+    "severity": "high",
+    "status": "new",
+    "timestamp": "2026-10-30T04:35:00.041281+00:00",
+    "sourceIp": "192.168.1.194",
+    "destIp": "192.168.1.30 (+2 more)",
+    "deviceName": "192.168.1.194",
+    "protocol": "tcp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 0.9998,
+    "flowCount": 44,
+    "reason": "The Random Forest model flagged 44 flows from 192.168.1.194 (tcp) as attack-like, spread across 3 destination IPs and 44 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "44",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "3",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "44",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "1.000",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-30T04:35:00.041281+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0016",
+    "key": "192.168.1.193|tcp",
+    "title": "Possible scanning activity from 192.168.1.193",
+    "severity": "high",
+    "status": "new",
+    "timestamp": "2026-10-30T04:35:00.132223+00:00",
+    "sourceIp": "192.168.1.193",
+    "destIp": "192.168.1.30 (+2 more)",
+    "deviceName": "192.168.1.193",
+    "protocol": "tcp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 1.0,
+    "flowCount": 29,
+    "reason": "The Random Forest model flagged 29 flows from 192.168.1.193 (tcp) as attack-like, spread across 3 destination IPs and 29 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "29",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "3",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "29",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "1.000",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-30T04:35:00.132223+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0017",
+    "key": "192.168.1.152|tcp",
+    "title": "Possible scanning activity from 192.168.1.152",
+    "severity": "medium",
+    "status": "new",
+    "timestamp": "2026-10-30T04:35:00.193613+00:00",
+    "sourceIp": "192.168.1.152",
+    "destIp": "192.168.1.32 (+2 more)",
+    "deviceName": "192.168.1.152",
+    "protocol": "tcp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 1.0,
+    "flowCount": 15,
+    "reason": "The Random Forest model flagged 15 flows from 192.168.1.152 (tcp) as attack-like, spread across 3 destination IPs and 15 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "15",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "3",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "15",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "1.000",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-30T04:35:00.193613+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0018",
+    "key": "192.168.1.190|tcp",
+    "title": "Possible scanning activity from 192.168.1.190",
+    "severity": "medium",
+    "status": "new",
+    "timestamp": "2026-10-30T04:35:00.238460+00:00",
+    "sourceIp": "192.168.1.190",
+    "destIp": "192.168.1.30 (+1 more)",
+    "deviceName": "192.168.1.190",
+    "protocol": "tcp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 1.0,
+    "flowCount": 10,
+    "reason": "The Random Forest model flagged 10 flows from 192.168.1.190 (tcp) as attack-like, spread across 2 destination IPs and 10 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "10",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "2",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "10",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "1.000",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-30T04:35:00.238460+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0019",
+    "key": "192.168.1.31|udp",
+    "title": "Possible scanning activity from 192.168.1.31",
+    "severity": "low",
+    "status": "new",
+    "timestamp": "2026-10-30T04:35:00.291458+00:00",
+    "sourceIp": "192.168.1.31",
+    "destIp": "192.168.1.1",
+    "deviceName": "192.168.1.31",
+    "protocol": "udp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 0.995,
+    "flowCount": 4,
+    "reason": "The Random Forest model flagged 4 flows from 192.168.1.31 (udp) as attack-like, spread across 1 destination IPs and 1 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "4",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "1",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "1",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "0.995",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-30T04:35:00.291458+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0020",
+    "key": "192.168.1.30|udp",
+    "title": "Possible scanning activity from 192.168.1.30",
+    "severity": "low",
+    "status": "new",
+    "timestamp": "2026-10-30T04:35:00.311341+00:00",
+    "sourceIp": "192.168.1.30",
+    "destIp": "192.168.1.152 (+1 more)",
+    "deviceName": "192.168.1.30",
+    "protocol": "udp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 0.9867,
+    "flowCount": 3,
+    "reason": "The Random Forest model flagged 3 flows from 192.168.1.30 (udp) as attack-like, spread across 2 destination IPs and 3 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "3",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "2",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "3",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "0.987",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-30T04:35:00.311341+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0021",
+    "key": "192.168.1.32|udp",
+    "title": "Possible scanning activity from 192.168.1.32",
+    "severity": "low",
+    "status": "new",
+    "timestamp": "2026-10-30T04:35:00.398878+00:00",
+    "sourceIp": "192.168.1.32",
+    "destIp": "192.168.1.1",
+    "deviceName": "192.168.1.32",
+    "protocol": "udp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 1.0,
+    "flowCount": 3,
+    "reason": "The Random Forest model flagged 3 flows from 192.168.1.32 (udp) as attack-like, spread across 1 destination IPs and 1 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "3",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "1",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "1",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "1.000",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-30T04:35:00.398878+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  },
+  {
+    "id": "AL-0022",
+    "key": "192.168.1.32|icmp",
+    "title": "Possible scanning activity from 192.168.1.32",
+    "severity": "low",
+    "status": "new",
+    "timestamp": "2026-10-30T04:35:00.608191+00:00",
+    "sourceIp": "192.168.1.32",
+    "destIp": "192.168.35.101 (+1 more)",
+    "deviceName": "192.168.1.32",
+    "protocol": "icmp",
+    "detectionMethod": "Random Forest (supervised)",
+    "score": 0.98,
+    "flowCount": 2,
+    "reason": "The Random Forest model flagged 2 flows from 192.168.1.32 (icmp) as attack-like, spread across 2 destination IPs and 1 ports. This resembles the scanning traffic in the training data. It is a model finding that needs investigation, not a confirmed attack.",
+    "features": [
+      {
+        "name": "Flagged flows from this source",
+        "value": "2",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination IPs",
+        "value": "2",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Distinct destination ports",
+        "value": "1",
+        "baseline": "not measured"
+      },
+      {
+        "name": "Average model score",
+        "value": "0.980",
+        "baseline": "not measured"
+      }
+    ],
+    "timeline": [
+      {
+        "time": "2026-10-30T04:35:00.608191+00:00",
+        "event": "Alert created from dataset upload: sample_2000.csv"
+      }
+    ]
+  }
+]

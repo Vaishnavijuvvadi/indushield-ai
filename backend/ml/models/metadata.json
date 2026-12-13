@@ -1,0 +1,169 @@
+{
+  "target_column": "label",
+  "target_meaning": {
+    "0": "normal",
+    "1": "attack"
+  },
+  "input_csv": "C:\\Users\\vaish\\OneDrive\\Desktop\\indushield ai\\backend\\data\\cleaned_network_data.csv",
+  "excluded_columns": {
+    "label": "This is the answer we want to predict. Using it would be cheating.",
+    "type": "This names the traffic category (for example normal or scanning). It matches the label very closely, so the model would not learn real attack patterns.",
+    "ts": "This is a timestamp, not a behaviour feature. The model could memorize when events happened instead of how the traffic looks.",
+    "src_ip": "This is the sender's address. The model could memorize devices instead of traffic patterns.",
+    "dst_ip": "This is the receiver's address. Same risk as src_ip: it identifies machines, not behaviour.",
+    "dns_query": "This text column has many unique domain names (high cardinality). The model could memorize rare strings instead of learning general attack signs.",
+    "http_uri": "Website paths also have many unique values. High-cardinality text does not generalize well.",
+    "ssl_subject": "Certificate identity text. Like other name fields, it can be memorized and is not a traffic behaviour feature.",
+    "ssl_issuer": "Certificate issuer name. Excluded for the same reason as ssl_subject."
+  },
+  "feature_columns": [
+    "src_port",
+    "dst_port",
+    "proto",
+    "service",
+    "duration",
+    "src_bytes",
+    "dst_bytes",
+    "conn_state",
+    "missed_bytes",
+    "src_pkts",
+    "src_ip_bytes",
+    "dst_pkts",
+    "dst_ip_bytes",
+    "dns_qclass",
+    "dns_qtype",
+    "dns_rcode",
+    "dns_AA",
+    "dns_RD",
+    "dns_RA",
+    "dns_rejected",
+    "ssl_version",
+    "ssl_cipher",
+    "ssl_resumed",
+    "ssl_established",
+    "http_trans_depth",
+    "http_method",
+    "http_referrer",
+    "http_version",
+    "http_request_body_len",
+    "http_response_body_len",
+    "http_status_code",
+    "http_user_agent",
+    "http_orig_mime_types",
+    "http_resp_mime_types",
+    "weird_name",
+    "weird_addl",
+    "weird_notice"
+  ],
+  "numeric_columns": [
+    "src_port",
+    "dst_port",
+    "duration",
+    "src_bytes",
+    "dst_bytes",
+    "missed_bytes",
+    "src_pkts",
+    "src_ip_bytes",
+    "dst_pkts",
+    "dst_ip_bytes",
+    "dns_qclass",
+    "dns_qtype",
+    "dns_rcode",
+    "http_request_body_len",
+    "http_response_body_len",
+    "http_status_code"
+  ],
+  "categorical_columns": [
+    "proto",
+    "service",
+    "conn_state",
+    "dns_AA",
+    "dns_RD",
+    "dns_RA",
+    "dns_rejected",
+    "ssl_version",
+    "ssl_cipher",
+    "ssl_resumed",
+    "ssl_established",
+    "http_trans_depth",
+    "http_method",
+    "http_referrer",
+    "http_version",
+    "http_user_agent",
+    "http_orig_mime_types",
+    "http_resp_mime_types",
+    "weird_name",
+    "weird_addl",
+    "weird_notice"
+  ],
+  "train_rows": 794860,
+  "test_rows": 198715,
+  "split": {
+    "test_size": 0.2,
+    "stratify": true,
+    "random_state": 42
+  },
+  "model": {
+    "type": "RandomForestClassifier",
+    "n_estimators": 100,
+    "n_jobs": -1,
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "metrics": {
+    "accuracy": 0.9997634803613215,
+    "precision": 0.9998988935159148,
+    "recall": 0.9998041247535763,
+    "f1": 0.9998515068891325,
+    "false_positive_rate": 0.00039554028330572794,
+    "confusion_matrix": {
+      "true_negative": 40435,
+      "false_positive": 16,
+      "false_negative": 31,
+      "true_positive": 158233
+    },
+    "top_10_features": [
+      {
+        "feature": "num__src_ip_bytes",
+        "importance": 0.20198753866294694
+      },
+      {
+        "feature": "cat__conn_state_OTH",
+        "importance": 0.1480411117140583
+      },
+      {
+        "feature": "num__src_pkts",
+        "importance": 0.1357203647625957
+      },
+      {
+        "feature": "cat__conn_state_S0",
+        "importance": 0.0884496326246041
+      },
+      {
+        "feature": "cat__proto_tcp",
+        "importance": 0.08016349500353012
+      },
+      {
+        "feature": "cat__proto_udp",
+        "importance": 0.06959079733676066
+      },
+      {
+        "feature": "num__dst_port",
+        "importance": 0.04685885723543315
+      },
+      {
+        "feature": "cat__service_dns",
+        "importance": 0.021729264110907403
+      },
+      {
+        "feature": "num__src_port",
+        "importance": 0.02060629750851227
+      },
+      {
+        "feature": "num__dst_ip_bytes",
+        "importance": 0.018301829042495915
+      }
+    ]
+  },
+  "suspiciously_perfect_warning": "WARNING: these scores look suspiciously perfect (around 99.9% or higher). That can mean data leakage (the model saw information too close to the answer), or that this CSV is an easy split (here: mostly normal vs scanning). Do not treat this as a finished real-world IDS. Check that label/type/IPs were not used, and look at which features were most important."
+}
